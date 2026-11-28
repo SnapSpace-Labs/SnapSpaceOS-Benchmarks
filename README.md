@@ -1,3 +1,12 @@
+<!-- repo-header:start (added 28 Nov 2026 tidy-up; safe to remove) -->
+> [!NOTE]
+> **Family:** SnapSpace safety gate · **Status:** Stalled
+>
+> SnapSpace benchmark results across the verticals. Public.
+>
+> All repos are listed in one place: [START HERE](https://github.com/jcousins118-zipco2/Engineering-Estate/blob/main/START-HERE.md)
+<!-- repo-header:end -->
+
 # SnapSpaceOS Benchmarks
 
 Verified test results across all SnapSpaceOS verticals. All data from real runs on commodity hardware (2-core ThinkPad T480s, i5-8350U, 16GB).
